@@ -1,0 +1,107 @@
+{
+  "license": "CC BY 4.0 (the library itself: MIT)",
+  "attribution": "Source: Taza (https://taza.ae), makani",
+  "source": "https://github.com/taza-ae/makani",
+  "note": "Answers of the makani library (npm and PyPI) to sample inputs. This file is a fixed sample, not a service: to convert your own numbers, install the library, which works offline.",
+  "encode_samples": [
+    {
+      "label": "A point in Downtown Dubai",
+      "lat": 25.1972,
+      "lon": 55.2744,
+      "makani": "26132 87899",
+      "mgrs": "40R CN 26132 87899"
+    },
+    {
+      "label": "The first sample of Dubai Municipality's web-service manual",
+      "lat": 25.2646373680001,
+      "lon": 55.3121682890001,
+      "makani": "30032 95320",
+      "mgrs": "40R CN 30032 95320"
+    },
+    {
+      "label": "A point in Jebel Ali, in the western square BN",
+      "lat": 25.025059,
+      "lon": 55.002522,
+      "makani": "98450 69209",
+      "mgrs": "40R BN 98450 69209"
+    }
+  ],
+  "decode_samples": [
+    {
+      "makani": "26132 87899",
+      "lat": 25.1972035,
+      "lon": 55.2743971,
+      "square": "CN",
+      "mgrs": "40R CN 26132 87899",
+      "easting": 326132,
+      "northing": 2787899,
+      "region": "dubai",
+      "ambiguous": false,
+      "candidates": [
+        {
+          "lat": 25.1972035,
+          "lon": 55.2743971,
+          "square": "CN",
+          "mgrs": "40R CN 26132 87899",
+          "easting": 326132,
+          "northing": 2787899,
+          "region": "dubai"
+        }
+      ]
+    },
+    {
+      "makani": "30032 95320",
+      "lat": 25.2646384,
+      "lon": 55.3121655,
+      "square": "CN",
+      "mgrs": "40R CN 30032 95320",
+      "easting": 330032,
+      "northing": 2795320,
+      "region": "dubai",
+      "ambiguous": false,
+      "candidates": [
+        {
+          "lat": 25.2646384,
+          "lon": 55.3121655,
+          "square": "CN",
+          "mgrs": "40R CN 30032 95320",
+          "easting": 330032,
+          "northing": 2795320,
+          "region": "dubai"
+        }
+      ]
+    },
+    {
+      "makani": "11054 43089",
+      "lat": 24.7909156,
+      "lon": 55.130941,
+      "square": "CN",
+      "mgrs": "40R CN 11054 43089",
+      "easting": 311054,
+      "northing": 2743089,
+      "region": "dubai",
+      "ambiguous": true,
+      "candidates": [
+        {
+          "lat": 24.7909156,
+          "lon": 55.130941,
+          "square": "CN",
+          "mgrs": "40R CN 11054 43089",
+          "easting": 311054,
+          "northing": 2743089,
+          "region": "dubai"
+        },
+        {
+          "lat": 24.8000013,
+          "lon": 56.1200003,
+          "square": "DN",
+          "mgrs": "40R DN 11054 43089",
+          "easting": 411054,
+          "northing": 2743089,
+          "region": "hatta"
+        }
+      ],
+      "note": "Fits both Hatta (square DN) and the mainland desert 100 km to the west (square CN): both readings are returned, the mainland first."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "license": "CC BY 4.0 (the library itself: MIT)",
+  "attribution": "Source: Taza (https://taza.ae), uae-validators",
+  "source": "https://github.com/taza-ae/uae-validators",
+  "note": "Answers of the uae-validators library (npm and PyPI) to sample inputs. The numbers are made up for testing and belong to nobody. This file is a fixed sample, not a service.",
+  "examples": [
+    {
+      "type": "iban",
+      "function": "validate_iban",
+      "input": "AE07 0331 2345 6789 0123 456",
+      "result": {
+        "valid": true,
+        "error": null,
+        "value": "AE070331234567890123456",
+        "formatted": "AE07 0331 2345 6789 0123 456",
+        "bank_code": "033",
+        "account": "1234567890123456"
+      }
+    },
+    {
+      "type": "trn",
+      "function": "validate_trn",
+      "input": "100012345300003",
+      "result": {
+        "valid": true,
+        "error": null,
+        "value": "100012345300003",
+        "tin": "1000123453",
+        "suffix": "00003",
+        "vat": true,
+        "luhn": true
+      }
+    },
+    {
+      "type": "trn",
+      "function": "validate_trn",
+      "input": "200012345300003",
+      "result": {
+        "valid": false,
+        "error": "invalid_prefix",
+        "value": null
+      }
+    },
+    {
+      "type": "emirates_id",
+      "function": "validate_emirates_id",
+      "input": "784-1945-1234567-0",
+      "result": {
+        "valid": true,
+        "error": null,
+        "value": "784194512345670",
+        "formatted": "784-1945-1234567-0",
+        "year_block": "1945",
+        "serial": "1234567",
+        "check_digit": "0",
+        "luhn": false
+      }
+    },
+    {
+      "type": "makani",
+      "function": "validate_makani",
+      "input": "26132 87899",
+      "result": {
+        "valid": true,
+        "error": null,
+        "value": "2613287899",
+        "formatted": "26132 87899",
+        "easting": "26132",
+        "northing": "87899"
+      }
+    }
+  ]
+}

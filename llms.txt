@@ -1,0 +1,26 @@
+# dubai-open-data-api
+
+> Five static JSON files about Dubai homes, served from GitHub Pages and described in OpenAPI 3.0.3: rental yield of apartments for the city and 26 areas, the Base Rate of the Central Bank of the UAE, ten property rules with official sources, and sample answers of the makani and uae-validators libraries. Not a hosted service: every address returns a whole fixed file. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+Credit line: Source: Taza (https://taza.ae), dubai-open-data-api
+
+- Every value is copied by scripts/build.py from Taza's open tables; nothing is estimated here.
+- Yield figures are area and city medians for apartments in finished buildings; the period is in each row. Net yield deducts the building service charge only.
+- Each rule carries its official source and the day it was last read. Rules and fees change.
+- Makani conversion and UAE number checks are done offline by the libraries makani and uae-validators (npm and PyPI), not by a server.
+- Licence: data and text CC BY 4.0, code MIT. Name the Dubai Land Department for the yield figures and the Central Bank of the UAE for the Base Rate.
+
+## Files
+- [dubai-net-yields-2026.json](https://taza-ae.github.io/dubai-open-data-api/data/dubai-net-yields-2026.json): gross and net rental yield, city and 26 areas
+- [uae-base-rate.json](https://taza-ae.github.io/dubai-open-data-api/data/uae-base-rate.json): every level of the Base Rate on record
+- [dubai-property-rules.json](https://taza-ae.github.io/dubai-open-data-api/data/dubai-property-rules.json): ten rules with official sources
+- [makani-samples.json](https://taza-ae.github.io/dubai-open-data-api/data/makani-samples.json): sample answers of the makani library
+- [validators-examples.json](https://taza-ae.github.io/dubai-open-data-api/data/validators-examples.json): sample answers of the uae-validators library
+- [openapi.yaml](https://taza-ae.github.io/dubai-open-data-api/openapi.yaml): the description
+
+## More
+- [Source tables: Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields)
+- [Source tables: Dubai property rules](https://github.com/taza-ae/dubai-property-rules)
+- [makani](https://github.com/taza-ae/makani) and [uae-validators](https://github.com/taza-ae/uae-validators)
+- [Taza map of Dubai home prices and rents](https://taza.ae/)
+- [All open data and tools from Taza](https://taza.ae/open-data/)

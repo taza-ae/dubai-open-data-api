@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-data-api. If you use this work in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai open data as JSON, with an OpenAPI description"
+abstract: >-
+  Five static JSON files about Dubai homes, served from GitHub Pages and described in OpenAPI 3.0.3: rental
+  yield of apartments for the city and 26 areas, the Base Rate of the Central Bank of the UAE, ten property
+  rules with their official sources, and sample answers of the makani and uae-validators libraries. Every value
+  is copied by a script from Taza's open tables. There is no hosted service: the files are fixed copies, and the
+  conversions and checks are done by the libraries.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-data-api"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - open data
+  - OpenAPI
+  - JSON
+  - rental yield
+  - Base Rate
+  - property rules
+  - Makani
+  - real estate

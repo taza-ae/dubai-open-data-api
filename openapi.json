@@ -1,0 +1,675 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Dubai open data as JSON, by Taza",
+    "version": "1.1.0",
+    "description": "Five static JSON files with figures and rules about Dubai homes, served from GitHub Pages, and their description for API tools. There is no hosted service behind this: every address returns a whole file, takes no parameters and needs no key. Converting a Makani number or checking an Emirates ID, TRN or IBAN is done by the open libraries makani and uae-validators (npm and PyPI), which run offline; two of the files show their answers to sample inputs. Made by Taza (https://taza.ae), a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. Credit: Source: Taza (https://taza.ae), dubai-open-data-api. Data CC BY 4.0, code and this description MIT.",
+    "contact": {
+      "name": "Taza",
+      "url": "https://taza.ae/open-data/",
+      "email": "info@taza.ae"
+    },
+    "license": {
+      "name": "MIT",
+      "url": "https://github.com/taza-ae/dubai-open-data-api/blob/main/LICENSE.md"
+    }
+  },
+  "externalDocs": {
+    "description": "All open data and tools from Taza",
+    "url": "https://taza.ae/open-data/"
+  },
+  "servers": [
+    {
+      "url": "https://taza-ae.github.io/dubai-open-data-api/data",
+      "description": "Static files on GitHub Pages"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Rents and prices",
+      "description": "City and area figures from Taza's open tables."
+    },
+    {
+      "name": "Rules",
+      "description": "Fees and rules, each with its official source."
+    },
+    {
+      "name": "Samples of the libraries",
+      "description": "Fixed sample answers of the makani and uae-validators libraries."
+    }
+  ],
+  "paths": {
+    "/dubai-net-yields-2026.json": {
+      "get": {
+        "operationId": "getDubaiNetYields",
+        "tags": [
+          "Rents and prices"
+        ],
+        "summary": "Rental yield of Dubai apartments, city and 26 areas",
+        "description": "Gross and net rental yield, median price, rent and service charge per sq ft, for the city by bedrooms and for 26 areas. Copied from dubai-net-rental-yields; the period is in each row.",
+        "responses": {
+          "200": {
+            "description": "The whole file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NetYields"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/uae-base-rate.json": {
+      "get": {
+        "operationId": "getUaeBaseRate",
+        "tags": [
+          "Rents and prices"
+        ],
+        "summary": "Base Rate of the Central Bank of the UAE, every level on record",
+        "description": "Each row is a level of the Base Rate with the day it took effect and the announcement. Copied from uae-eibor.",
+        "responses": {
+          "200": {
+            "description": "The whole file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BaseRate"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dubai-property-rules.json": {
+      "get": {
+        "operationId": "getDubaiPropertyRules",
+        "tags": [
+          "Rules"
+        ],
+        "summary": "Ten Dubai property rules with their official sources",
+        "description": "Purchase fees, the Golden Visa threshold, Ejari and DEWA charges, the housing fee, notice periods and the cap on rent increases. Copied from dubai-property-rules and dubai-move-in-costs.",
+        "responses": {
+          "200": {
+            "description": "The whole file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PropertyRules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/makani-samples.json": {
+      "get": {
+        "operationId": "getMakaniSamples",
+        "tags": [
+          "Samples of the libraries"
+        ],
+        "summary": "Sample answers of the makani library",
+        "description": "Makani numbers turned into coordinates and back, with the case of a number that fits two places. A fixed sample: the conversion itself is done by the makani library on your machine.",
+        "responses": {
+          "200": {
+            "description": "The whole file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MakaniSamples"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/validators-examples.json": {
+      "get": {
+        "operationId": "getValidatorExamples",
+        "tags": [
+          "Samples of the libraries"
+        ],
+        "summary": "Sample answers of the uae-validators library",
+        "description": "What the library answers for a sample IBAN, tax registration number, Emirates ID and Makani number. A fixed sample: the checks themselves are done by the uae-validators library on your machine.",
+        "responses": {
+          "200": {
+            "description": "The whole file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidatorExamples"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "NetYields": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "city": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "scope": {
+                  "type": "string"
+                },
+                "gross_yield_pct": {
+                  "type": "number"
+                },
+                "net_yield_pct": {
+                  "type": "number"
+                },
+                "service_charge_drag_points": {
+                  "type": "number"
+                },
+                "service_charge_share_of_rent_pct": {
+                  "type": "number"
+                },
+                "price_aed_sqft": {
+                  "type": "number"
+                },
+                "rent_aed_sqft": {
+                  "type": "number"
+                },
+                "service_charge_aed_sqft": {
+                  "type": "number"
+                },
+                "buildings": {
+                  "type": "integer"
+                },
+                "sales": {
+                  "type": "integer"
+                },
+                "rental_contracts": {
+                  "type": "integer"
+                },
+                "period": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "scope",
+                "gross_yield_pct",
+                "net_yield_pct",
+                "service_charge_drag_points",
+                "service_charge_share_of_rent_pct",
+                "price_aed_sqft",
+                "rent_aed_sqft",
+                "service_charge_aed_sqft",
+                "buildings",
+                "sales",
+                "rental_contracts",
+                "period"
+              ]
+            }
+          },
+          "areas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "area": {
+                  "type": "string"
+                },
+                "rank_net": {
+                  "type": "integer"
+                },
+                "rank_gross": {
+                  "type": "integer"
+                },
+                "gross_yield_pct": {
+                  "type": "number"
+                },
+                "net_yield_pct": {
+                  "type": "number"
+                },
+                "service_charge_drag_points": {
+                  "type": "number"
+                },
+                "service_charge_share_of_rent_pct": {
+                  "type": "number"
+                },
+                "service_charge_median_aed_sqft": {
+                  "type": "number"
+                },
+                "price_aed_sqft": {
+                  "type": "number"
+                },
+                "rent_aed_sqft": {
+                  "type": "number"
+                },
+                "buildings": {
+                  "type": "integer"
+                },
+                "sales": {
+                  "type": "integer"
+                },
+                "rental_contracts": {
+                  "type": "integer"
+                },
+                "period": {
+                  "type": "string"
+                },
+                "taza_url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "area",
+                "rank_net",
+                "rank_gross",
+                "gross_yield_pct",
+                "net_yield_pct",
+                "service_charge_drag_points",
+                "service_charge_share_of_rent_pct",
+                "service_charge_median_aed_sqft",
+                "price_aed_sqft",
+                "rent_aed_sqft",
+                "buildings",
+                "sales",
+                "rental_contracts",
+                "period",
+                "taza_url"
+              ]
+            }
+          }
+        }
+      },
+      "BaseRate": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "latest_rate_pct": {
+            "type": "number"
+          },
+          "latest_effective_date": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "rates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "effective_date": {
+                  "type": "string"
+                },
+                "rate_pct": {
+                  "type": "number"
+                },
+                "previous_rate_pct": {
+                  "type": "number",
+                  "nullable": true
+                },
+                "change_bp": {
+                  "type": "integer",
+                  "nullable": true
+                },
+                "announced": {
+                  "type": "string"
+                },
+                "level_basis": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "effective_date",
+                "rate_pct",
+                "previous_rate_pct",
+                "change_bp",
+                "announced",
+                "level_basis",
+                "source_url"
+              ]
+            }
+          }
+        }
+      },
+      "PropertyRules": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer"
+          },
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "rules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "value_text": {
+                  "type": "string"
+                },
+                "value": {},
+                "unit": {
+                  "type": "string"
+                },
+                "effective_from": {
+                  "type": "string",
+                  "nullable": true
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "source_urls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "source_table": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "category",
+                "title",
+                "value_text",
+                "value",
+                "unit",
+                "effective_from",
+                "checked",
+                "source_urls",
+                "source_table"
+              ]
+            }
+          }
+        }
+      },
+      "MakaniSamples": {
+        "type": "object",
+        "properties": {
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "encode_samples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "lat": {
+                  "type": "number"
+                },
+                "lon": {
+                  "type": "number"
+                },
+                "makani": {
+                  "type": "string"
+                },
+                "mgrs": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "label",
+                "lat",
+                "lon",
+                "makani",
+                "mgrs"
+              ]
+            }
+          },
+          "decode_samples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "makani": {
+                  "type": "string"
+                },
+                "lat": {
+                  "type": "number"
+                },
+                "lon": {
+                  "type": "number"
+                },
+                "square": {
+                  "type": "string"
+                },
+                "mgrs": {
+                  "type": "string"
+                },
+                "easting": {
+                  "type": "integer"
+                },
+                "northing": {
+                  "type": "integer"
+                },
+                "region": {
+                  "type": "string"
+                },
+                "ambiguous": {
+                  "type": "boolean"
+                },
+                "candidates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "lat": {
+                        "type": "number"
+                      },
+                      "lon": {
+                        "type": "number"
+                      },
+                      "square": {
+                        "type": "string"
+                      },
+                      "mgrs": {
+                        "type": "string"
+                      },
+                      "easting": {
+                        "type": "integer"
+                      },
+                      "northing": {
+                        "type": "integer"
+                      },
+                      "region": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "lat",
+                      "lon",
+                      "square",
+                      "mgrs",
+                      "easting",
+                      "northing",
+                      "region"
+                    ]
+                  }
+                },
+                "note": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "makani",
+                "lat",
+                "lon",
+                "square",
+                "mgrs",
+                "easting",
+                "northing",
+                "region",
+                "ambiguous",
+                "candidates"
+              ]
+            }
+          }
+        }
+      },
+      "ValidatorExamples": {
+        "type": "object",
+        "properties": {
+          "license": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                },
+                "function": {
+                  "type": "string"
+                },
+                "input": {
+                  "type": "string"
+                },
+                "result": {
+                  "type": "object",
+                  "properties": {
+                    "valid": {
+                      "type": "boolean"
+                    },
+                    "error": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "value": {
+                      "type": "string",
+                      "nullable": true
+                    },
+                    "formatted": {
+                      "type": "string"
+                    },
+                    "bank_code": {
+                      "type": "string"
+                    },
+                    "account": {
+                      "type": "string"
+                    },
+                    "tin": {
+                      "type": "string"
+                    },
+                    "suffix": {
+                      "type": "string"
+                    },
+                    "vat": {
+                      "type": "boolean"
+                    },
+                    "luhn": {
+                      "type": "boolean"
+                    },
+                    "year_block": {
+                      "type": "string"
+                    },
+                    "serial": {
+                      "type": "string"
+                    },
+                    "check_digit": {
+                      "type": "string"
+                    },
+                    "easting": {
+                      "type": "string"
+                    },
+                    "northing": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "valid",
+                    "error",
+                    "value"
+                  ]
+                }
+              },
+              "required": [
+                "type",
+                "function",
+                "input",
+                "result"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

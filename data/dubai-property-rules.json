@@ -1,0 +1,208 @@
+{
+  "count": 10,
+  "license": "CC BY 4.0",
+  "attribution": "Source: Taza (https://taza.ae), dubai-property-rules",
+  "source": "https://github.com/taza-ae/dubai-property-rules",
+  "note": "Ten rules picked from dubai-property-rules and dubai-move-in-costs. value is the figure of the source table; value_text says it in words. The full tables hold more rules, earlier versions and the exact place in each source.",
+  "rules": [
+    {
+      "id": "dld.transfer_fee",
+      "category": "purchase",
+      "title": "Fee for registering a property sale (transfer fee)",
+      "value_text": "4% of the sale value, shared equally by seller and buyer unless they agree otherwise",
+      "value": 0.04,
+      "unit": "share of the sale value",
+      "effective_from": "2013-09-18",
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+        "https://dubailand.gov.ae/en/eservices/request-for-sale-registration"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "dld.mortgage_registration_fee",
+      "category": "purchase",
+      "title": "Fee for registering a mortgage",
+      "value_text": "0.25% of the mortgage value",
+      "value": 0.0025,
+      "unit": "share of the mortgage (debt) value",
+      "effective_from": "2013-09-18",
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+        "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "golden_visa.property_threshold",
+      "category": "golden_visa",
+      "title": "Minimum property value for a real estate investor's golden residence permit",
+      "value_text": "AED 2,000,000 minimum property value",
+      "value": 2000000,
+      "unit": "AED",
+      "effective_from": null,
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+        "https://gdrfad.gov.ae/en/node/13914"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "ejari.registration_fee",
+      "category": "move_in",
+      "title": "Fee for registering or renewing a tenancy contract (Ejari)",
+      "value_text": "AED 177.75 online (100 registration + 10 knowledge + 10 innovation + 55 service partner + 2.75 VAT); AED 220 at a trustee centre",
+      "value": {
+        "online": {
+          "registration": 100,
+          "knowledge": 10,
+          "innovation": 10,
+          "service_partner": 55,
+          "vat": 2.75,
+          "total": 177.75
+        },
+        "trustee_centre": {
+          "registration": 100,
+          "knowledge": 10,
+          "innovation": 10,
+          "service_partner": 95,
+          "vat": 4.75,
+          "total": 220
+        }
+      },
+      "unit": "AED per contract",
+      "effective_from": null,
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "dewa.security_deposit",
+      "category": "move_in",
+      "title": "DEWA security deposit (electricity and water)",
+      "value_text": "AED 2,000 for a flat, AED 4,000 for a villa, refundable",
+      "value": {
+        "flat": 2000,
+        "villa": 4000
+      },
+      "unit": "AED",
+      "effective_from": null,
+      "checked": "2026-12-17",
+      "source_urls": [
+        "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in",
+        "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-out"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-move-in-costs/blob/main/records.csv"
+    },
+    {
+      "id": "dewa.activation",
+      "category": "move_in",
+      "title": "DEWA activation charges (move-in)",
+      "value_text": "AED 155 for a small meter (125 connection + 10 registration + 10 knowledge + 10 innovation), AED 330 for a large meter",
+      "value": {
+        "small_meter": 155,
+        "large_meter": 330,
+        "parts": {
+          "connection_small": 125,
+          "connection_large": 300,
+          "registration": 10,
+          "knowledge": 10,
+          "innovation": 10
+        }
+      },
+      "unit": "AED",
+      "effective_from": "2026-01-23",
+      "checked": "2026-12-17",
+      "source_urls": [
+        "https://www.dewa.gov.ae/en/about-us/service-guide/consumer-services/move-in"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-move-in-costs/blob/main/records.csv"
+    },
+    {
+      "id": "dm.housing_fee",
+      "category": "rent",
+      "title": "Dubai Municipality housing fee",
+      "value_text": "5% of the annual rent, billed in twelve monthly parts on the DEWA bill",
+      "value": 0.05,
+      "unit": "share of the annual rent, billed in twelve monthly parts on the DEWA bill",
+      "effective_from": null,
+      "checked": "2026-12-17",
+      "source_urls": [
+        "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+        "https://www.dm.gov.ae/dubai-municipality-services/"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-move-in-costs/blob/main/records.csv"
+    },
+    {
+      "id": "rent.change_notice",
+      "category": "rent",
+      "title": "Notice before changing the terms of a lease, including the rent",
+      "value_text": "90 days before the lease expires, for any change of its terms, the rent included",
+      "value": 90,
+      "unit": "days before the lease expires",
+      "effective_from": "2008-12-01",
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "rent.eviction_notice",
+      "category": "rent",
+      "title": "Notice of eviction at the end of a lease",
+      "value_text": "12 months before the date of eviction",
+      "value": 12,
+      "unit": "months before the date of eviction",
+      "effective_from": "2008-12-01",
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20(33)%20of%202008%20Amending%20Law%20No.%20(26)%20of%202007.html"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    },
+    {
+      "id": "rent.increase_cap",
+      "category": "rent",
+      "title": "Maximum rent increase when a lease is renewed",
+      "value_text": "No increase if the rent is up to 10% below the average for similar homes; up to 5% if 11 to 20% below; 10% if 21 to 30% below; 15% if 31 to 40% below; 20% if more than 40% below",
+      "value": [
+        {
+          "gap_max": 10,
+          "max_increase": 0
+        },
+        {
+          "gap_min": 11,
+          "gap_max": 20,
+          "max_increase": 5
+        },
+        {
+          "gap_min": 21,
+          "gap_max": 30,
+          "max_increase": 10
+        },
+        {
+          "gap_min": 31,
+          "gap_max": 40,
+          "max_increase": 15
+        },
+        {
+          "gap_gt": 40,
+          "max_increase": 20
+        }
+      ],
+      "unit": "gap and increase in percent; the increase is a percent of the current rent",
+      "effective_from": "2013-12-18",
+      "checked": "2026-12-13",
+      "source_urls": [
+        "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Decree%20No.%20(43)%20of%202013%20Determining%20Rent%20Increase%20for%20Real%20Property.html"
+      ],
+      "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Dubai open data as JSON, with an OpenAPI description",
+  "upload_type": "dataset",
+  "description": "<p>Five static JSON files about Dubai homes, served from GitHub Pages and described in OpenAPI 3.0.3: rental yield of apartments for the city and 26 areas, the Base Rate of the Central Bank of the UAE, ten property rules with their official sources, and sample answers of the makani and uae-validators libraries. Every value is copied by a script from Taza's open tables. There is no hosted service: the files are fixed copies, and the conversions and checks are done by the libraries.</p><p>The figures rest on open data of the Dubai Land Department and on announcements of the Central Bank of the UAE; the rules quote the Dubai Land Department, DEWA, the UAE Government portal and Dubai's legislation. The Dubai Land Department, DEWA, the Central Bank of the UAE and Dubai Municipality have not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "open data",
+    "OpenAPI",
+    "JSON",
+    "rental yield",
+    "Base Rate",
+    "property rules",
+    "Makani",
+    "real estate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.github.io/dubai-open-data-api/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/uae-eibor",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-property-rules",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-move-in-costs",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/makani",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/uae-validators",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

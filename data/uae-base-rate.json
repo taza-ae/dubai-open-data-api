@@ -1,0 +1,200 @@
+{
+  "count": 21,
+  "latest_rate_pct": 4.15,
+  "latest_effective_date": "2026-12-10",
+  "license": "CC BY 4.0",
+  "attribution": "Source: Taza (https://taza.ae), uae-eibor",
+  "source": "https://github.com/taza-ae/uae-eibor",
+  "note": "The Base Rate of the Central Bank of the UAE: the first level on record and each change since, each with its announcement.",
+  "rates": [
+    {
+      "effective_date": "2020-07-12",
+      "rate_pct": 0.1,
+      "previous_rate_pct": null,
+      "change_bp": null,
+      "announced": "2020-07-06",
+      "level_basis": "derived from the next level",
+      "source_url": "https://www.wam.ae/en/article/hszrak19-central-bank-launches-new-overnight-deposit"
+    },
+    {
+      "effective_date": "2021-06-17",
+      "rate_pct": 0.15,
+      "previous_rate_pct": 0.1,
+      "change_bp": 5,
+      "announced": "2021-06-17",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrcifi-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-03-17",
+      "rate_pct": 0.4,
+      "previous_rate_pct": 0.15,
+      "change_bp": 25,
+      "announced": "2022-03-16",
+      "level_basis": "derived from the previous level",
+      "source_url": "https://www.wam.ae/en/article/hszrecuq-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-05-05",
+      "rate_pct": 0.9,
+      "previous_rate_pct": 0.4,
+      "change_bp": 50,
+      "announced": "2022-05-04",
+      "level_basis": "derived from the previous level",
+      "source_url": "https://www.wam.ae/en/article/hszrengg-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-06-16",
+      "rate_pct": 1.65,
+      "previous_rate_pct": 0.9,
+      "change_bp": 75,
+      "announced": "2022-06-15",
+      "level_basis": "derived from the previous level",
+      "source_url": "https://www.wam.ae/en/article/hszrexu4-cbuae-raises-the-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-07-28",
+      "rate_pct": 2.4,
+      "previous_rate_pct": 1.65,
+      "change_bp": 75,
+      "announced": "2022-07-27",
+      "level_basis": "derived from the previous level",
+      "source_url": "https://www.wam.ae/en/article/hszrf72j-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-09-22",
+      "rate_pct": 3.15,
+      "previous_rate_pct": 2.4,
+      "change_bp": 75,
+      "announced": "2022-09-21",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrfj76-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-11-03",
+      "rate_pct": 3.9,
+      "previous_rate_pct": 3.15,
+      "change_bp": 75,
+      "announced": "2022-11-02",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrfsj1-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2022-12-15",
+      "rate_pct": 4.4,
+      "previous_rate_pct": 3.9,
+      "change_bp": 50,
+      "announced": "2022-12-14",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrg3ap-uae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2023-02-02",
+      "rate_pct": 4.65,
+      "previous_rate_pct": 4.4,
+      "change_bp": 25,
+      "announced": "2023-02-01",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrgd3r-uae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2023-03-23",
+      "rate_pct": 4.9,
+      "previous_rate_pct": 4.65,
+      "change_bp": 25,
+      "announced": "2023-03-22",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrgqi6-uae-raises-base-rate"
+    },
+    {
+      "effective_date": "2023-05-04",
+      "rate_pct": 5.15,
+      "previous_rate_pct": 4.9,
+      "change_bp": 25,
+      "announced": "2023-05-03",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrgzt5-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2023-07-27",
+      "rate_pct": 5.4,
+      "previous_rate_pct": 5.15,
+      "change_bp": 25,
+      "announced": "2023-07-26",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/hszrhkz6-cbuae-raises-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2024-09-19",
+      "rate_pct": 4.9,
+      "previous_rate_pct": 5.4,
+      "change_bp": -50,
+      "announced": "2024-09-18",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/b58zc6w-cbuae-lowers-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2024-11-08",
+      "rate_pct": 4.65,
+      "previous_rate_pct": 4.9,
+      "change_bp": -25,
+      "announced": "2024-11-07",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/b62r0i3-cbuae-lowers-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2024-12-19",
+      "rate_pct": 4.4,
+      "previous_rate_pct": 4.65,
+      "change_bp": -25,
+      "announced": "2024-12-18",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/b6r5saw-cbuae-lowers-interest-rates-basis-points"
+    },
+    {
+      "effective_date": "2025-09-18",
+      "rate_pct": 4.15,
+      "previous_rate_pct": 4.4,
+      "change_bp": -25,
+      "announced": "2025-09-17",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/blr5xxc-uae-lowers-interest-rates-basis-points"
+    },
+    {
+      "effective_date": "2025-10-30",
+      "rate_pct": 3.9,
+      "previous_rate_pct": 4.15,
+      "change_bp": -25,
+      "announced": "2025-10-29",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/bmg65es-uae-cuts-key-interest-rate-basis-points"
+    },
+    {
+      "effective_date": "2025-12-11",
+      "rate_pct": 3.65,
+      "previous_rate_pct": 3.9,
+      "change_bp": -25,
+      "announced": "2025-12-10",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/bn56ctj-uae-cuts-benchmark-interest-rate-365"
+    },
+    {
+      "effective_date": "2026-09-17",
+      "rate_pct": 3.9,
+      "previous_rate_pct": 3.65,
+      "change_bp": 25,
+      "announced": "2026-09-16",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/c29xz9m-cbuae-raises-the-base-rate-basis-points"
+    },
+    {
+      "effective_date": "2026-12-10",
+      "rate_pct": 4.15,
+      "previous_rate_pct": 3.9,
+      "change_bp": 25,
+      "announced": "2026-12-09",
+      "level_basis": "stated",
+      "source_url": "https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
+    }
+  ]
+}
