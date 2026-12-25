@@ -45,8 +45,8 @@
       "effective_from": null,
       "checked": "2026-12-13",
       "source_urls": [
-        "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
-        "https://gdrfad.gov.ae/en/node/13914"
+        "https://gdrfad.gov.ae/en/node/13914",
+        "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/"
       ],
       "source_table": "https://github.com/taza-ae/dubai-property-rules/blob/main/rules.csv"
     },
