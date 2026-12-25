@@ -30,6 +30,7 @@ the files only show what those libraries answer to sample inputs.
 | [`data/validators-examples.json`](data/validators-examples.json) | 5 | What the checks answer for a sample IBAN, tax registration number, Emirates ID and Makani number; the numbers are made up for testing | answers of [uae-validators](https://github.com/taza-ae/uae-validators) |
 | [`openapi.yaml`](openapi.yaml), [`openapi.json`](openapi.json) | | The description of the five addresses and the shape of each file, OpenAPI 3.0.3 | written by `scripts/build.py` |
 | [`scripts/build.py`](scripts/build.py) | | Builds every file above from the source tables; `--check` fails if a file differs from a fresh build | |
+| [`CHANGELOG.md`](CHANGELOG.md) | | What changed in each release; one version number for the release, the citation file and the OpenAPI description | |
 | [`tools/thingspeak_dubai_updater.py`](tools/thingspeak_dubai_updater.py) | | A separate small tool, see [below](#the-thingspeak-tool) | |
 
 The period of the yield figures is written in every row (`period`), and every rule carries the day its source was last

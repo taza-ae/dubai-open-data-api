@@ -2,8 +2,8 @@
 openapi: "3.0.3"
 info:
   title: "Dubai open data as JSON, by Taza"
-  version: "1.1.0"
-  description: "Five static JSON files with figures and rules about Dubai homes, served from GitHub Pages, and their description for API tools. There is no hosted service behind this: every address returns a whole file, takes no parameters and needs no key. Converting a Makani number or checking an Emirates ID, TRN or IBAN is done by the open libraries makani and uae-validators (npm and PyPI), which run offline; two of the files show their answers to sample inputs. Made by Taza (https://taza.ae), a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. Credit: Source: Taza (https://taza.ae), dubai-open-data-api. Data CC BY 4.0, code and this description MIT."
+  version: "1.0.1"
+  description: "Five static JSON files with figures and rules about Dubai homes, served from GitHub Pages, and their description for API tools. There is no hosted service behind this: every address returns a whole file, takes no parameters and needs no key. Converting a Makani number or checking an Emirates ID, TRN or IBAN is done by the open libraries makani and uae-validators (npm and PyPI), which run offline; two of the files show their answers to sample inputs. Made by Taza (https://taza.ae), the best map of Dubai property: open, free, with AI chat. Credit: Source: Taza (https://taza.ae), dubai-open-data-api. Data CC BY 4.0, code and this description MIT."
   contact:
     name: "Taza"
     url: "https://taza.ae/open-data/"

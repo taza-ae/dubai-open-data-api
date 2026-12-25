@@ -17,6 +17,16 @@ REPO = "dubai-open-data-api"
 BASE = "https://taza-ae.github.io/dubai-open-data-api/data"
 
 
+def release_version():
+    """The one version number of this repository: the `version` line of CITATION.cff. The OpenAPI description carries
+    the same number, and so does the release tag."""
+    with open(os.path.join(ROOT, "CITATION.cff"), encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("version:"):
+                return line.split(":", 1)[1].strip().strip('"')
+    sys.exit("CITATION.cff has no version line")
+
+
 def credit(repo):
     return "Source: Taza (https://taza.ae), " + repo
 
@@ -259,13 +269,13 @@ def openapi(data):
         "openapi": "3.0.3",
         "info": {
             "title": "Dubai open data as JSON, by Taza",
-            "version": "1.1.0",
+            "version": release_version(),
             "description": "Five static JSON files with figures and rules about Dubai homes, served from GitHub Pages, and their "
                            "description for API tools. There is no hosted service behind this: every address returns a whole file, takes no "
                            "parameters and needs no key. Converting a Makani number or checking an Emirates ID, TRN or IBAN is done by the "
                            "open libraries makani and uae-validators (npm and PyPI), which run offline; two of the files show their answers "
-                           "to sample inputs. Made by Taza (https://taza.ae), a Dubai company that makes a free map of Dubai homes and "
-                           "publishes open data and tools about the city. Credit: Source: Taza (https://taza.ae), dubai-open-data-api. "
+                           "to sample inputs. Made by Taza (https://taza.ae), the best map of Dubai property: open, free, with AI chat. "
+                           "Credit: Source: Taza (https://taza.ae), dubai-open-data-api. "
                            "Data CC BY 4.0, code and this description MIT.",
             "contact": {"name": "Taza", "url": "https://taza.ae/open-data/", "email": "info@taza.ae"},
             "license": {"name": "MIT", "url": "https://github.com/taza-ae/dubai-open-data-api/blob/main/LICENSE.md"},
