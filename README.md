@@ -4,6 +4,8 @@
 
 # Dubai open data as JSON, with an OpenAPI description
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637534.svg)](https://doi.org/10.5281/zenodo.25637534)
+
 Five small JSON files with figures and rules about Dubai homes, served as static files from GitHub Pages and described
 in OpenAPI 3.0.3, so that an app, a notebook or an API tool can read them from one fixed address without a key.
 
@@ -14,6 +16,8 @@ This is not a hosted service. Every address returns a whole file and takes no pa
 or checking an Emirates ID, a tax registration number or an IBAN, is done on your own machine by the open libraries
 [makani](https://github.com/taza-ae/makani) and [uae-validators](https://github.com/taza-ae/uae-validators); two of
 the files only show what those libraries answer to sample inputs.
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637534)
 
 ## What is in the files
 
@@ -97,6 +101,19 @@ repository: with your own channel and key the script works the same way, and `--
 Apps, websites, AI products and articles that use these files: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), dubai-open-data-api
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637534
+
+```bibtex
+@misc{taza_dubai_open_data_api,
+  author       = {{Taza}},
+  title        = {Dubai open data as JSON, with an OpenAPI description},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-open-data-api}},
+  doi          = {10.5281/zenodo.25637534},
+  note         = {Source: Taza (https://taza.ae), dubai-open-data-api}
+}
+```
 
 Where the yield figures are shown, also name the *Dubai Land Department*, whose open data they are counted from; for
 the Base Rate, the *Central Bank of the UAE*; for a rule, the official source linked in its row. Nothing else is asked
